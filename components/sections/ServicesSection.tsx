@@ -68,9 +68,9 @@ export function ServicesSection() {
             className="relative"
           >
             <div className="absolute -inset-4 rounded-full bg-[var(--accent-blue)]/5 blur-3xl" aria-hidden />
-            <div className="relative grid grid-cols-2 gap-4">
+            <div className="relative grid grid-cols-2 gap-3 sm:gap-4">
               <div className="space-y-4">
-                <div className="group relative h-64 overflow-hidden rounded-xl border border-white/5 bg-white/5">
+                <div className="group relative h-56 overflow-hidden rounded-xl border border-white/5 bg-white/5 sm:h-64">
                   <Image
                     src="/images/whole_cycle_1.png"
                     alt="Огляд процесу імпорту автомобіля"
@@ -79,18 +79,18 @@ export function ServicesSection() {
                     sizes="(min-width: 1024px) 22vw, 42vw"
                   />
                 </div>
-                <div className="flex h-48 items-center justify-center rounded-xl border border-white/5 bg-white/5 p-8">
-                  <span className="text-4xl font-bold text-[var(--accent-blue)]">100%</span>
-                  <p className="ml-4 text-[10px] font-bold uppercase tracking-widest text-white/40">Контроль якості</p>
+                <div className="flex h-44 flex-col items-center justify-center gap-2 rounded-xl border border-white/5 bg-white/5 p-5 text-center sm:h-48 sm:p-8">
+                  <span className="text-3xl font-bold text-[var(--text-white)] sm:text-4xl">100%</span>
+                  <p className="text-[9px] font-bold uppercase tracking-widest text-white/40 sm:text-[10px]">Контроль якості</p>
                 </div>
               </div>
 
               <div className="space-y-4 pt-8">
-                <div className="flex h-48 flex-col items-center justify-center rounded-xl border border-white/5 bg-white/5 p-8 text-center">
-                  <span className="text-4xl font-bold text-white">Повний супровід</span>
-                  <p className="mt-3 text-[10px] font-bold uppercase tracking-widest text-white/40">усіх процесів</p>
+                <div className="flex h-44 flex-col items-center justify-center rounded-xl border border-white/5 bg-white/5 p-5 text-center sm:h-48 sm:p-8">
+                  <span className="text-3xl font-bold leading-tight text-white sm:text-4xl">Повний супровід</span>
+                  <p className="mt-2 text-[9px] font-bold uppercase tracking-widest text-white/40 sm:mt-3 sm:text-[10px]">усіх процесів</p>
                 </div>
-                <div className="group relative h-64 overflow-hidden rounded-xl border border-white/5 bg-white/5">
+                <div className="group relative h-56 overflow-hidden rounded-xl border border-white/5 bg-white/5 sm:h-64">
                   <Image
                     src="/images/whole_cycle_2.png"
                     alt="Логістика та доставка авто"
